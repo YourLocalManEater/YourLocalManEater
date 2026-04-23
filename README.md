@@ -1,9 +1,5 @@
-### Hi there, I'm testhub123-sudo! 👋
+<div align="center">
 
-I'm a passionate developer who loves building cool things.
 
-**I work with:**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=m7xp6t5nim84cs9e7ahjvmesy&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&bar_color=b2bed2&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=m7xp6t5nim84cs9e7ahjvmesy&redirect=true)
